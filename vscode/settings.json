@@ -1,0 +1,15 @@
+{
+  "editor.wordWrap": "on",
+  "editor.renderWhitespace": "boundary",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  "vscode-neovim.compositeKeys": {
+    "jk": {
+      "command": "vscode-neovim.escape",
+      "args": [],
+    },
+  },
+  "vscode-neovim.compositeTimeout": 500,
+}

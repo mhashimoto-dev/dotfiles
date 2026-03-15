@@ -1,0 +1,11 @@
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    sw = switch
+    cm = commit
+    df = diff
+    lo = log --oneline
+    lg = log --oneline --graph --decorate --all
+    last = log -1 HEAD
+    undo = reset --soft HEAD~1
